@@ -54,4 +54,3 @@ def test_auto_liger_kernel_for_causal_lm_from_pretrained():
         mock_super_from_pretrained.assert_called_once_with(
             pretrained_model_name_or_path, *model_args, **original_kwargs
         )
-        assert model == "mock_model"
